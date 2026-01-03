@@ -1,0 +1,19 @@
+/* Element selector (lowest priority) */
+p {
+  color: blue;
+}
+
+/* Class selector (higher than element) */
+.text {
+  color: green;
+}
+
+/* ID selector (higher than class) */
+#main-text {
+  color: red;
+}
+
+/* Inline style (highest priority)
+<p id="main-text" class="text" style="color: purple;">Hello</p>
+Result → purple
+*/
