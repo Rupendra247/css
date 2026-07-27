@@ -1,4 +1,4 @@
-GitHub Restrictions: GitHub strips out external stylesheets (<link>) and internal <style> tags for security.
+ GitHub strips out external stylesheets (<link>) and internal <style> tags for security.
 
 Inline CSS: Use inline style="..." attributes within HTML tags (like <div> or <span>) for custom colors, alignment, and sizing.
 
